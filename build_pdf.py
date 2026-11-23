@@ -229,20 +229,43 @@ hr { margin: 1.6mm 0 0; }
 """
 
 
-def build(short: bool = False, swe: bool = False) -> None:
+ONEPAGE = {
+    "en": ("cv-1page.en.md", "Alex_Castillo_Gonzalez_Software_Developer_1-page.pdf", "Software Developer"),
+    "es": ("cv-1page.es.md", "Alex_Castillo_Gonzalez_Desarrollador_1-pagina_ES.pdf", "Desarrollador de Software"),
+}
+
+# The one-page CVs are standalone files (different length, different language), so they
+# do not go through the long/short/ai/swe markers. Same stylesheet, tighter spacing.
+ONEPAGE_TIGHTENING = SHORT_TIGHTENING + """
+body { font-size: 8.5pt; line-height: 1.26; }
+@page { margin: 9mm 12mm 10mm; }
+h2 { margin: 2mm 0 0.7mm; }
+"""
+
+
+def build(short: bool = False, swe: bool = False, onepage: str | None = None) -> None:
     short = short or swe  # the generalist CV only exists at application length
-    with open(SOURCE, encoding="utf-8") as handle:
-        text = select_variant(handle.read(), short, swe)
+    if onepage:
+        source, name, title = ONEPAGE[onepage]
+        with open(os.path.join(HERE, source), encoding="utf-8") as handle:
+            text = handle.read()
+        output = os.path.join(HERE, name)
+        short = True
+    else:
+        with open(SOURCE, encoding="utf-8") as handle:
+            text = select_variant(handle.read(), short, swe)
+        title = "Software Engineer" if swe else "Applied AI Engineer"
+        output = OUTPUT_SWE if swe else OUTPUT_SHORT if short else OUTPUT_LONG
 
     body = markdown.markdown(text, extensions=["extra", "sane_lists"])
-    document = f"<!doctype html><html><head><meta charset='utf-8'>" \
-               f"<title>Alex Castillo González — " \
-               f"{'Software Engineer' if swe else 'Applied AI Engineer'}</title></head>" \
+    document = f"<!doctype html><html lang='{onepage or 'en'}'><head><meta charset='utf-8'>" \
+               f"<title>Alex Castillo González — {title}</title></head>" \
                f"<body>{body}</body></html>"
 
-    output = OUTPUT_SWE if swe else OUTPUT_SHORT if short else OUTPUT_LONG
     sheets = [CSS(string=STYLESHEET)]
-    if short:
+    if onepage:
+        sheets.append(CSS(string=ONEPAGE_TIGHTENING))
+    elif short:
         sheets.append(CSS(string=SHORT_TIGHTENING))
 
     rendered = HTML(string=document, base_url=HERE).render(stylesheets=sheets)
@@ -251,11 +274,18 @@ def build(short: bool = False, swe: bool = False) -> None:
     pages = len(rendered.pages)
     size_kb = os.path.getsize(output) / 1024
     print(f"Wrote {output} ({size_kb:.0f} KB, {pages} pages)")
-    if short and pages > 2:
-        print(f"  !! {pages} pages — the short version is meant to be 2. Trim further.")
+    limit = 1 if onepage else 2
+    if short and pages > limit:
+        print(f"  !! {pages} pages — this version is meant to be {limit}. Trim further.")
 
 
 if __name__ == "__main__":
     import sys
 
-    build(short="--short" in sys.argv, swe="--swe" in sys.argv)
+    onepage_flags = [f for f in ("--onepage", "--onepage-es") if f in sys.argv]
+    if "--onepage" in onepage_flags:
+        build(onepage="en")
+    if "--onepage-es" in onepage_flags:
+        build(onepage="es")
+    if not onepage_flags:
+        build(short="--short" in sys.argv, swe="--swe" in sys.argv)

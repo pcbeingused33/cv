@@ -9,6 +9,8 @@ on:
     branches: [main]
     paths:
       - README.md
+      - cv-1page.en.md
+      - cv-1page.es.md
       - build_pdf.py
       - .github/workflows/pdf.yml
   workflow_dispatch:
@@ -48,6 +50,7 @@ jobs:
           python build_pdf.py
           python build_pdf.py --short
           python build_pdf.py --swe
+          python build_pdf.py --onepage --onepage-es
 
       # build_pdf.py prints a warning when the short version overruns two pages, but a
       # warning in a log nobody reads is not a check. This fails the run instead.
@@ -63,6 +66,12 @@ jobs:
               print(f"{path}: {pages} pages")
               if pages != 2:
                   sys.exit(f"expected 2 pages, got {pages} — trim README.md")
+          for path in ("Alex_Castillo_Gonzalez_Software_Developer_1-page.pdf",
+                       "Alex_Castillo_Gonzalez_Desarrollador_1-pagina_ES.pdf"):
+              pages = len(PdfReader(path).pages)
+              print(f"{path}: {pages} pages")
+              if pages != 1:
+                  sys.exit(f"expected 1 page, got {pages} — trim the cv-1page source")
           PY
 
       # The renderer kerns pairs like "Ty" and "Ta" with a positioning offset that text

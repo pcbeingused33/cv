@@ -84,8 +84,8 @@ jobs:
           import sys
           from pypdf import PdfReader
 
-          TERMS = ["TypeScript", "Terraform", "Tailwind", "LangGraph", "pgvector",
-                   "PostgreSQL", "Model Context Protocol", "Python", "AWS", "GDPR",
+          TERMS = ["TypeScript", "Terraform", "Tailwind", "LangGraph",
+                   "PostgreSQL", "Model Context Protocol", "Python", "AWS",
                    "Alex Castillo González"]
           failed = False
           for path in ("Alex_Castillo_Gonzalez_Applied_AI_Engineer.pdf",

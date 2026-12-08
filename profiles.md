@@ -1,7 +1,7 @@
 # Textos para LinkedIn y GitHub
 
-Misma fuente que `cv-1page.en.md`. Cifras comprobadas el 2026-12-02: 2.289 PRs mergeadas
-(búsqueda de GitHub), 83 % de las decididas, 465+ repos (100+ con más de 10k★), 330+
+Misma fuente que `cv-1page.en.md`. Cifras comprobadas el 2026-12-08: 3.019 PRs mergeadas
+(búsqueda de GitHub), 85 % de las decididas, 588 repos (118 con más de 10k★), 413
 organizaciones. Vuelve a contarlas antes de pegar si pasan más de unas semanas.
 
 ---
@@ -9,12 +9,12 @@ organizaciones. Vuelve a contarlas antes de pegar si pasan más de unas semanas.
 ## LinkedIn
 
 **Headline (220 caracteres máx.)**
-Software Engineer · Python, TypeScript, Ruby · 2,289 merged open-source PRs (Tailscale, LiteLLM, Microsoft, NVIDIA, PostHog) · Open to junior roles · Remote from Santo Domingo, DR
+Software Engineer · Python, TypeScript, Ruby · 3,019 merged open-source PRs (Tailscale, LiteLLM, Microsoft, NVIDIA, PostHog) · Open to junior roles · Remote from Santo Domingo, DR
 
 **About**
 I fix and ship code in other teams' codebases: reproduce the bug a user reported, write a test that fails, make the fix and take it through code review until it is merged. Python, TypeScript and Ruby; backends, SDKs, LLM API integrations and web front ends.
 
-Since August 2026, maintainers have merged 2,289 of my pull requests in 465+ repositories at 330+ organizations, 100+ of them with over 10k stars: Tailscale, ByteDance's deer-flow, RAGFlow, LiteLLM, Remotion, Payload CMS, Symfony, MLflow, Haystack, and the SDKs of Microsoft, NVIDIA, PostHog, Temporal, Redis and Sentry. 83% of the pull requests maintainers decided on were merged. Every one is searchable in my merge log.
+Since August 2026, maintainers have merged 3,019 of my pull requests in 588 repositories at 413 organizations, 118 of them with over 10k stars: Tailscale, ByteDance's deer-flow, RAGFlow, LiteLLM, Remotion, Payload CMS, Symfony, MLflow, Haystack, and the SDKs of Microsoft, NVIDIA, PostHog, Temporal, Redis and Sentry. 85% of the pull requests maintainers decided on were merged. Every one is searchable in my merge log.
 
 I do this with tanda, an AI-assisted engineering system I built and maintain: coding agents find bugs and fix them with a failing test, and an independent reviewer re-runs that test before anything is published. I set the rules: only fixes maintainers want, limits per repository, AI use disclosed.
 
@@ -42,7 +42,7 @@ Looking for an entry-level or junior developer role, remote or in Santo Domingo.
 Remote from Santo Domingo, DR (UTC−4). I fix bugs in other teams' codebases: reproduce,
 write a failing test, fix, and take it through review until it is merged.
 
-**2,289 merged pull requests in 465+ repositories** (100+ with over 10k★) —
+**3,019 merged pull requests in 588 repositories** (118 with over 10k★) —
 [searchable merge log](https://portfolio-alexgonzalez33.vercel.app)
 
 Merged into Tailscale, ByteDance's deer-flow, RAGFlow, LiteLLM, Remotion, Payload CMS, Symfony,

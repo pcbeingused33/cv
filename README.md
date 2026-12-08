@@ -1,6 +1,6 @@
 # Alex Castillo González
 
-**Software Engineer · Python · TypeScript · Ruby · 2,289 merged open-source pull requests**
+**Software Engineer · Python · TypeScript · Ruby · 3,019 merged open-source pull requests**
 
 Santo Domingo, Dominican Republic — UTC−4 · Remote · Independent contractor (Spanish passport) · Spanish & Catalan (native), English (professional) · **Available immediately**
 [alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [github.com/pcbeingused33](https://github.com/pcbeingused33) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez) · Merge Log: [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
@@ -13,8 +13,8 @@ Santo Domingo, Dominican Republic — UTC−4 · Remote · Independent contracto
 I fix and ship code in other teams' codebases: reproduce the bug a user reported, write a test
 that fails, make the fix and take it through code review until the maintainers merge it. I
 work in Python, TypeScript and Ruby, on backends, SDKs, LLM API integrations and web front
-ends. Since August 2026, maintainers have merged **2,289 of my pull requests in 465+
-repositories at 330+ organizations**, 100+ of those repositories with over 10k★: Tailscale,
+ends. Since August 2026, maintainers have merged **3,019 of my pull requests in 588
+repositories at 413 organizations**, 118 of those repositories with over 10k★: Tailscale,
 ByteDance's deer-flow, RAGFlow, LiteLLM, Remotion, Payload CMS, Symfony, MLflow, Haystack, and
 the SDKs of Microsoft, NVIDIA, PostHog, Temporal, Redis and Sentry. I do this with
 [`tanda`](https://github.com/pcbeingused33/tanda), an AI-assisted engineering system I built
@@ -24,7 +24,7 @@ I am looking for an entry-level or junior role where I can do the same work insi
 <!--short:
 I fix and ship code in other teams' codebases: reproduce the bug a user reported, write a test
 that fails, make the fix and take it through code review until it is merged. Since August
-2026, maintainers have merged **2,289 of my pull requests in 465+ repositories at 330+
+2026, maintainers have merged **3,019 of my pull requests in 588 repositories at 413
 organizations**, including Microsoft, NVIDIA, PostHog, Temporal, Redis and Sentry. I do this
 with [`tanda`](https://github.com/pcbeingused33/tanda), an AI-assisted engineering system I
 built and maintain. Looking for an entry-level or junior role where I can do the same work
@@ -57,7 +57,7 @@ independent review gates · cost and merge-rate tracking
 ### Open-source contributor · Remote
 **Aug 2026 – present**
 
-**2,289 merged pull requests in 465+ repositories, 100+ of them with over 10k★.** 83% of the
+**3,019 merged pull requests in 588 repositories, 118 of them with over 10k★.** 85% of the
 pull requests maintainers decided on were merged. Most merges by company: Microsoft (33:
 semantic-kernel, PyRIT, playwright-dotnet), PostHog (32, across its Python, JS, .NET and
 Android SDKs), Temporal (30, across its SDKs in seven languages), Redis (25), Sentry (23),

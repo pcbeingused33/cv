@@ -1,6 +1,6 @@
 # Alex Castillo González
 
-**Ingeniero de software · Python · TypeScript · Ruby · 2.289 PRs mergeadas en open source**
+**Ingeniero de software · Python · TypeScript · Ruby · 3.019 PRs mergeadas en open source**
 
 Santo Domingo, República Dominicana — UTC−4 · Remoto, disponibilidad inmediata · Pasaporte español · Español y catalán (nativo), inglés (profesional)
 [alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [github.com/pcbeingused33](https://github.com/pcbeingused33) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
@@ -11,8 +11,7 @@ Santo Domingo, República Dominicana — UTC−4 · Remoto, disponibilidad inmed
 
 Arreglo y entrego código en proyectos de otros equipos: reproduzco el bug, escribo un test que
 falla, hago el arreglo y lo llevo por la revisión hasta el merge. Desde agosto de 2026, los
-mantenedores han mergeado **2.289 de mis pull requests en más de 465 repositorios de más de
-330 organizaciones**, entre ellas Microsoft, NVIDIA, PostHog, Temporal, Redis y Sentry. Lo hago
+mantenedores han mergeado **3.019 de mis pull requests en 588 repositorios de 413 organizaciones**, entre ellas Microsoft, NVIDIA, PostHog, Temporal, Redis y Sentry. Lo hago
 con **tanda**, un sistema de ingeniería asistida por IA que he construido y mantengo. Busco un
 puesto junior o de entrada para hacerlo dentro de un equipo.
 
@@ -35,8 +34,8 @@ puesto junior o de entrada para hacerlo dentro de un equipo.
 ### Contribuidor open source · Remoto
 **ago. 2026 – actualidad**
 
-**2.289 pull requests mergeadas** en más de 465 repositorios, **más de 100 de ellos con más de
-10k★**; se mergeó el 83 % de las PRs que los mantenedores decidieron. Con código en Tailscale,
+**3.019 pull requests mergeadas** en 588 repositorios, **118 de ellos con más de
+10k★**; se mergeó el 85 % de las PRs que los mantenedores decidieron. Con código en Tailscale,
 deer-flow de ByteDance, RAGFlow, LiteLLM, Remotion, bat, Payload CMS, Symfony, MLflow y
 Haystack. Más merges por empresa: Microsoft (33), PostHog (32), Temporal (30), Redis (25),
 Sentry (23), NVIDIA (21). Todas en el [merge log](https://portfolio-alexgonzalez33.vercel.app).

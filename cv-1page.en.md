@@ -1,89 +1,67 @@
 # Alex Castillo González
 
-**Software Engineer · Python · TypeScript · Ruby · 4,315 merged open-source PRs**
+**Junior Software Engineer · Python · TypeScript / React · Ruby on Rails**
 
-Santo Domingo, Dominican Republic — UTC−4 · Remote, available immediately · Spanish passport · Spanish & Catalan (native), English (professional)
-[alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [github.com/pcbeingused33](https://github.com/pcbeingused33) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
-
----
+Santo Domingo, Dominican Republic (UTC−4) · Remote or Santo Domingo · Available immediately
+Spanish citizen · Spanish and Catalan (native), English (professional)
+[alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez)
+[github.com/pcbeingused33](https://github.com/pcbeingused33) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
 
 ## Summary
 
-I fix and ship code in other teams' codebases: reproduce the bug a user reported, write a test
-that fails, make the fix and take it through code review until it is merged. Since August
-2026, maintainers have merged **4,315 of my pull requests in 712 repositories at 474
-organizations**, including Microsoft, NVIDIA, PostHog, Temporal, Redis and Sentry. I do this
-with **tanda**, an AI-assisted engineering system I built and maintain. Looking for an
-entry-level or junior role where I can do the same work inside one team.
-
----
+Junior full-stack developer. I build and deploy web applications with Python, TypeScript and React, and I worked with Ruby and PostgreSQL in a paid internship. I use AI coding tools every day and check the result with tests. Pull requests I submitted have been merged into Tailscale, LiteLLM and PostHog. Looking for an internship, trainee or junior role in a team where I can learn and stay.
 
 ## Skills
 
-**Backend** — Python (pytest, asyncio) · Ruby on Rails · REST APIs · PostgreSQL · fixes in Go, C# and Java
+- **Backend:** Python (Django, pytest), Ruby on Rails, Node.js (Express), REST APIs, PostgreSQL
+- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML/CSS, Tailwind
+- **Tools:** Git, GitHub Actions, Docker, AWS (Lambda, DynamoDB), Terraform
+- **AI:** OpenAI, Anthropic and Gemini APIs, MCP, Claude Code
 
-**Web** — TypeScript · JavaScript · React · Next.js · HTML/CSS · Tailwind
+## Projects (built with Claude Code)
 
-**LLM APIs** — OpenAI, Anthropic, Gemini, Bedrock: streaming, tool calls, token and cost tracking · MCP
+### Weather-Aware Truck Routing · React, TypeScript, Django · [demo](https://weather-truck-routing-p4iz.onrender.com) · [code](https://github.com/pcbeingused33/weather-truck-routing)
 
-**Tooling** — Git/GitHub · GitHub Actions · Docker · AWS · Terraform · Claude Code and Codex with independent review
+Compares three truck routes using the weather forecast for the hour the truck reaches each point, and recommends the safest. Risk rules covered by tests; deployed with Docker.
 
----
+### Docs Lite · React, TypeScript, Express, PostgreSQL · [demo](https://docs-lite-mc84.onrender.com) · [code](https://github.com/pcbeingused33/docs-lite)
 
-## Open source
+Document editor with file import and sharing by role. Permissions are enforced on the server, and conflicting edits are never overwritten silently.
 
-### Open-source contributor · Remote
-**Aug 2026 – present**
+### Business Ops Agent · Python, MCP, AWS Lambda, DynamoDB, Terraform · [code](https://github.com/pcbeingused33/mcp-business-agent)
 
-**4,315 merged pull requests** in 712 repositories, **137 of them with over 10k★**; 85% of
-the PRs maintainers decided on were merged. Merged into Tailscale, ByteDance's deer-flow,
-RAGFlow, LiteLLM, Remotion, bat, Payload CMS, Symfony, MLflow and Haystack. Most merges by
-company: Microsoft (72), PostHog (77), Temporal (50), Redis (64), Sentry (47), NVIDIA (38).
-All searchable in the [merge log](https://portfolio-alexgonzalez33.vercel.app). Best contributions:
+Server that lets an AI assistant check a small business's catalog, stock and bookings, and prepare quotes and orders.
 
-- **Tailscale** ([#22118](https://github.com/tailscale/tailscale/pull/22118), Go): fixed the
-  redirect for nested directories in `tailscale serve`.
-- **LiteLLM** ([#44795](https://github.com/BerriAI/litellm/pull/44795)): streamed Vertex AI
-  pass-through calls were billed less than the same call non-streamed; both now price with
-  the regional uplift.
-- **ByteDance deer-flow** ([#7677](https://github.com/bytedance/deer-flow/pull/7677),
-  security): a tool argument named `runtime` was captured by LangGraph's runtime injection
-  instead of reaching the tool.
-- **PostHog** ([posthog-python#1091](https://github.com/PostHog/posthog-python/pull/1091)):
-  streamed OpenAI tool calls without an index were dropped from analytics; I fixed the same
-  bug in 24 repositories.
+## Experience
 
----
+### Fullstack Developer (paid internship) · TECNOBIT (Grupo Oesía)
 
-## Projects
+Valdepeñas, Spain · Aug – Nov 2022
 
-**[tanda](https://github.com/pcbeingused33/tanda)** — the system behind my open-source work;
-I built and maintain it. Coding agents share one queue: some find bugs, others fix them with a
-failing test, and an independent reviewer re-runs that test before anything is published.
-I set the rules (only fixes maintainers want, per-repo limits, AI use disclosed). Python, MIT.
+- Added features to an internal Rails application in a team of five.
+- Wrote Ruby routines that moved data from JSON files and the Jira API into PostgreSQL.
+- Built forms, multi-step validation and views that change with the user's role.
 
-**[llm-drift-lint](https://github.com/pcbeingused33/llm-drift-lint)** — flags OpenAI,
-Anthropic and Gemini calls in Python that break when a provider changes or retires a model.
+### Part-time Programming Teacher · Le Wagon
 
----
+Remote · Oct 2022
 
-## Experience & education
+- Taught Ruby, SQL, JavaScript and Rails to bootcamp students and helped them debug their code.
 
-### TECNOBIT (Grupo Oesía) — Fullstack Developer · Valdepeñas, Spain
-**Aug 2022 – Nov 2022**
+### Open-source contributor
 
-- Shipped features to an internal Rails app in a team of five: Ruby routines moving JSON and
-  **Jira API** data into PostgreSQL, multi-stage validation, role-dependent views.
+Remote · Aug 2026 – present
 
-### Le Wagon — Part-time Programming Teacher · Remote
-**Oct 2022**
+- 4,300+ merged pull requests, most of the code written by AI agents that I direct with **tanda**, a tool I built. I choose the projects, set the rules and handle what the agents escalate. AI use is disclosed.
+- Examples: [Tailscale #22118](https://github.com/tailscale/tailscale/pull/22118), a broken redirect; [LiteLLM #44795](https://github.com/BerriAI/litellm/pull/44795), a billing mismatch; [PostHog #1091](https://github.com/PostHog/posthog-python/pull/1091), lost analytics data.
 
-- Taught a fullstack bootcamp cohort (Ruby, Rails, SQL, JavaScript), after graduating from
-  the Le Wagon Fullstack Web Development bootcamp (2022). LaunchSchool self-study 2022–2025.
+### Manager, then founder · Family churro business
 
-### Churrería business — Manager, then founder · Spain / Toronto
-**2023 – Jul 2026**
+Spain and Toronto · 2023 – Jul 2026
 
-- Managed the family business in Spain, then moved it to Toronto alone (lease, imported
-  machinery, permits) and ran it with no hires until July 2026; built its website and an AI
-  chat widget.
+- Ran the family business in Spain, then opened and operated my own shop in Toronto until it closed. Built its website and an AI chat widget.
+
+## Education
+
+- **Le Wagon:** Fullstack Web Development bootcamp, 2022
+- **LaunchSchool:** self-study, 2022 – 2025

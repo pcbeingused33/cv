@@ -1,91 +1,67 @@
 # Alex Castillo González
 
-**Ingeniero de software · Python · TypeScript · Ruby · 4.315 PRs mergeadas en open source**
+**Desarrollador de software junior · Python · TypeScript / React · Ruby on Rails**
 
-Santo Domingo, República Dominicana — UTC−4 · Remoto, disponibilidad inmediata · Pasaporte español · Español y catalán (nativo), inglés (profesional)
-[alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [github.com/pcbeingused33](https://github.com/pcbeingused33) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
-
----
+Santo Domingo, República Dominicana (UTC−4) · Remoto o en Santo Domingo · Disponibilidad inmediata
+Ciudadano español · Español y catalán (nativos), inglés (profesional)
+[alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez)
+[github.com/pcbeingused33](https://github.com/pcbeingused33) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
 
 ## Resumen
 
-Arreglo y entrego código en proyectos de otros equipos: reproduzco el bug, escribo un test que
-falla, hago el arreglo y lo llevo por la revisión hasta el merge. Desde agosto de 2026, los
-mantenedores han mergeado **4.315 de mis pull requests en 712 repositorios de 474 organizaciones**, entre ellas Microsoft, NVIDIA, PostHog, Temporal, Redis y Sentry. Lo hago
-con **tanda**, un sistema de ingeniería asistida por IA que he construido y mantengo. Busco un
-puesto junior o de entrada para hacerlo dentro de un equipo.
-
----
+Desarrollador full-stack junior. Construyo y despliego aplicaciones web con Python, TypeScript y React, y trabajé con Ruby y PostgreSQL en unas prácticas pagadas. Uso herramientas de IA a diario y compruebo el resultado con tests. Proyectos como Tailscale, LiteLLM y PostHog han aceptado pull requests que envié. Busco prácticas, un puesto trainee o junior en un equipo donde aprender y quedarme.
 
 ## Qué sé hacer
 
-**Backend** — Python (pytest, asyncio) · Ruby on Rails · APIs REST · PostgreSQL · arreglos en Go, C# y Java
+- **Backend:** Python (Django, pytest), Ruby on Rails, Node.js (Express), APIs REST, PostgreSQL
+- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML/CSS, Tailwind
+- **Herramientas:** Git, GitHub Actions, Docker, AWS (Lambda, DynamoDB), Terraform
+- **IA:** APIs de OpenAI, Anthropic y Gemini, MCP, Claude Code
 
-**Web** — TypeScript · JavaScript · React · Next.js · HTML/CSS · Tailwind
+## Proyectos (hechos con Claude Code)
 
-**APIs de LLM** — OpenAI, Anthropic, Gemini, Bedrock: streaming, tool calls, control de tokens y costes · MCP
+### Weather-Aware Truck Routing · React, TypeScript, Django · [demo](https://weather-truck-routing-p4iz.onrender.com) · [código](https://github.com/pcbeingused33/weather-truck-routing)
 
-**Herramientas** — Git/GitHub · GitHub Actions · Docker · AWS · Terraform · Claude Code y Codex con revisión independiente
+Compara tres rutas de camión según el tiempo previsto a la hora en que el camión pasa por cada punto y recomienda la más segura. Reglas de riesgo con tests; desplegado con Docker.
 
----
+### Docs Lite · React, TypeScript, Express, PostgreSQL · [demo](https://docs-lite-mc84.onrender.com) · [código](https://github.com/pcbeingused33/docs-lite)
 
-## Open source
+Editor de documentos con importación de archivos y permisos por rol. El servidor controla los permisos y nunca se pisa un cambio de otra persona sin avisar.
 
-### Contribuidor open source · Remoto
-**ago. 2026 – actualidad**
+### Business Ops Agent · Python, MCP, AWS Lambda, DynamoDB, Terraform · [código](https://github.com/pcbeingused33/mcp-business-agent)
 
-**4.315 pull requests mergeadas** en 712 repositorios, **137 de ellos con más de
-10k★**; se mergeó el 85 % de las PRs que los mantenedores decidieron. Con código en Tailscale,
-deer-flow de ByteDance, RAGFlow, LiteLLM, Remotion, bat, Payload CMS, Symfony, MLflow y
-Haystack. Más merges por empresa: Microsoft (72), PostHog (77), Temporal (50), Redis (64),
-Sentry (47), NVIDIA (38). Todas en el [merge log](https://portfolio-alexgonzalez33.vercel.app).
-Mejores contribuciones:
+Servidor que permite a un asistente de IA consultar el catálogo, el stock y las reservas de un pequeño negocio, y preparar presupuestos y pedidos.
 
-- **Tailscale** ([#22118](https://github.com/tailscale/tailscale/pull/22118), Go): arreglé la
-  redirección de directorios anidados en `tailscale serve`.
-- **LiteLLM** ([#44795](https://github.com/BerriAI/litellm/pull/44795)): las llamadas de
-  Vertex AI en streaming se cobraban menos que sin streaming; ahora ambas aplican el recargo
-  regional.
-- **deer-flow de ByteDance** ([#7677](https://github.com/bytedance/deer-flow/pull/7677),
-  seguridad): un argumento llamado `runtime` lo capturaba la inyección de runtime de LangGraph
-  en vez de llegar a la herramienta.
-- **PostHog** ([posthog-python#1091](https://github.com/PostHog/posthog-python/pull/1091)): las
-  tool calls de OpenAI en streaming sin índice se perdían en la analítica; arreglé el mismo bug
-  en 24 repositorios.
+## Experiencia
 
----
+### Desarrollador fullstack (prácticas pagadas) · TECNOBIT (Grupo Oesía)
 
-## Proyectos
+Valdepeñas, España · ago. – nov. 2022
 
-**[tanda](https://github.com/pcbeingused33/tanda)** — el sistema detrás de mi trabajo open
-source; lo construí y lo mantengo. Agentes de código comparten una cola: unos encuentran bugs,
-otros los arreglan con un test que falla y un revisor independiente repite ese test antes de
-publicar. Yo pongo las reglas (solo arreglos deseados, límites por repo, uso de IA declarado).
+- Añadí funcionalidades a una aplicación interna en Rails, en un equipo de cinco personas.
+- Escribí rutinas en Ruby que llevaban datos de archivos JSON y de la API de Jira a PostgreSQL.
+- Hice formularios, validación en varios pasos y vistas distintas según el rol del usuario.
 
-**[llm-drift-lint](https://github.com/pcbeingused33/llm-drift-lint)** — detecta llamadas a
-OpenAI, Anthropic y Gemini en Python que se rompen cuando un proveedor cambia o retira un modelo.
+### Profesor de programación a tiempo parcial · Le Wagon
 
----
+Remoto · oct. 2022
 
-## Experiencia y formación
+- Di clases de Ruby, SQL, JavaScript y Rails a estudiantes del bootcamp y les ayudé a depurar su código.
 
-### TECNOBIT (Grupo Oesía) — Desarrollador fullstack · Valdepeñas, España
-**ago. – nov. 2022**
+### Contribuidor open source
 
-- Funcionalidades para una aplicación interna en Rails en un equipo de cinco: rutinas en Ruby
-  que llevaban datos de JSON y de la **API de Jira** a PostgreSQL, validación en varias fases y
-  vistas según el rol.
+Remoto · ago. 2026 – actualidad
 
-### Le Wagon — Profesor de programación a tiempo parcial · Remoto
-**oct. 2022**
+- Más de 4.300 pull requests aceptadas; la mayor parte del código la escriben agentes de IA que dirijo con **tanda**, una herramienta que construí. Elijo los proyectos, pongo las reglas y resuelvo lo que los agentes me pasan. El uso de IA se declara.
+- Ejemplos: [Tailscale #22118](https://github.com/tailscale/tailscale/pull/22118), una redirección rota; [LiteLLM #44795](https://github.com/BerriAI/litellm/pull/44795), un error de facturación; [PostHog #1091](https://github.com/PostHog/posthog-python/pull/1091), datos de analítica que se perdían.
 
-- Di clase a una promoción del bootcamp fullstack (Ruby, Rails, SQL, JavaScript), tras
-  graduarme en el bootcamp de Desarrollo Web Fullstack de Le Wagon (2022). Estudio autodidacta
-  con LaunchSchool 2022–2025.
+### Encargado y luego fundador · Negocio familiar de churrería
 
-### Negocio de churrería — Encargado y luego fundador · España / Toronto
-**2023 – jul. 2026**
+España y Toronto · 2023 – jul. 2026
 
-- Llevé el negocio familiar en España y después lo trasladé a Toronto yo solo (local,
-  maquinaria importada, permisos), y lo operé sin empleados hasta julio de 2026; hice su web y
-  un chat de atención con IA.
+- Llevé el negocio familiar en España y después abrí y operé mi propio local en Toronto hasta su cierre. Hice su web y un chat de atención con IA.
+
+## Formación
+
+- **Le Wagon:** bootcamp de desarrollo web fullstack, 2022
+- **LaunchSchool:** estudio autodidacta, 2022 – 2025

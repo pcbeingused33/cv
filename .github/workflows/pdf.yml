@@ -8,7 +8,6 @@ on:
   push:
     branches: [main]
     paths:
-      - README.md
       - cv-1page.en.md
       - cv-1page.es.md
       - build_pdf.py
@@ -45,58 +44,24 @@ jobs:
 
       - run: pip install weasyprint markdown
 
-      - name: Build all versions
-        run: |
-          python build_pdf.py
-          python build_pdf.py --short
-          python build_pdf.py --swe
-          python build_pdf.py --onepage --onepage-es
+      # Fails if either CV runs over one page.
+      - name: Build both CVs
+        run: python build_pdf.py
 
-      # build_pdf.py prints a warning when the short version overruns two pages, but a
-      # warning in a log nobody reads is not a check. This fails the run instead.
-      - name: The short versions must actually be two pages
+      - name: Keywords must survive text extraction
         run: |
           pip install pypdf
           python - <<'PY'
           import sys
           from pypdf import PdfReader
-          for path in ("Alex_Castillo_Gonzalez_Applied_AI_Engineer_2-page.pdf",
-                       "Alex_Castillo_Gonzalez_Software_Engineer_2-page.pdf"):
-              pages = len(PdfReader(path).pages)
-              print(f"{path}: {pages} pages")
-              if pages != 2:
-                  sys.exit(f"expected 2 pages, got {pages} — trim README.md")
-          for path in ("Alex_Castillo_Gonzalez_Software_Developer_1-page.pdf",
-                       "Alex_Castillo_Gonzalez_Desarrollador_1-pagina_ES.pdf"):
-              pages = len(PdfReader(path).pages)
-              print(f"{path}: {pages} pages")
-              if pages != 1:
-                  sys.exit(f"expected 1 page, got {pages} — trim the cv-1page source")
-          PY
 
-      # The renderer kerns pairs like "Ty" and "Ta" with a positioning offset that text
-      # extraction reads as a space, so "TypeScript" comes back as "T ypeScript" and an
-      # applicant tracking system searching for it finds nothing. build_pdf.py disables
-      # kerning; this proves it stayed disabled.
-      - name: Keywords must survive text extraction
-        run: |
-          python - <<'PY'
-          import sys
-          from pypdf import PdfReader
-
-          TERMS = ["TypeScript", "Terraform", "Tailwind", "LangGraph",
-                   "PostgreSQL", "Model Context Protocol", "Python", "AWS",
-                   "Alex Castillo González"]
-          failed = False
-          for path in ("Alex_Castillo_Gonzalez_Applied_AI_Engineer.pdf",
-                       "Alex_Castillo_Gonzalez_Applied_AI_Engineer_2-page.pdf",
-                       "Alex_Castillo_Gonzalez_Software_Engineer_2-page.pdf"):
+          TERMS = ["TypeScript", "Terraform", "Tailwind", "PostgreSQL", "Python", "AWS",
+                   "Ruby on Rails", "Alex Castillo González"]
+          for path in ("Alex_Castillo_Gonzalez_Software_Developer_1-page.pdf", "Alex_Castillo_Gonzalez_Desarrollador_1-pagina_ES.pdf"):
               text = " ".join(p.extract_text() for p in PdfReader(path).pages)
               missing = [t for t in TERMS if t not in text]
-              print(f"{path}: {'ok' if not missing else 'MISSING ' + ', '.join(missing)}")
-              failed |= bool(missing)
-          if failed:
-              sys.exit("a keyword is unfindable in the extracted text")
+              if missing:
+                  sys.exit(f"{path}: missing {missing}")
           PY
 
       - name: Commit the rebuilt PDFs

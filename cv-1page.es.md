@@ -1,6 +1,6 @@
 # Alex Castillo González
 
-**Ingeniero de software · Python · TypeScript · Ruby · 3.019 PRs mergeadas en open source**
+**Ingeniero de software · Python · TypeScript · Ruby · 4.315 PRs mergeadas en open source**
 
 Santo Domingo, República Dominicana — UTC−4 · Remoto, disponibilidad inmediata · Pasaporte español · Español y catalán (nativo), inglés (profesional)
 [alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [github.com/pcbeingused33](https://github.com/pcbeingused33) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
@@ -11,7 +11,7 @@ Santo Domingo, República Dominicana — UTC−4 · Remoto, disponibilidad inmed
 
 Arreglo y entrego código en proyectos de otros equipos: reproduzco el bug, escribo un test que
 falla, hago el arreglo y lo llevo por la revisión hasta el merge. Desde agosto de 2026, los
-mantenedores han mergeado **3.019 de mis pull requests en 588 repositorios de 413 organizaciones**, entre ellas Microsoft, NVIDIA, PostHog, Temporal, Redis y Sentry. Lo hago
+mantenedores han mergeado **4.315 de mis pull requests en 712 repositorios de 474 organizaciones**, entre ellas Microsoft, NVIDIA, PostHog, Temporal, Redis y Sentry. Lo hago
 con **tanda**, un sistema de ingeniería asistida por IA que he construido y mantengo. Busco un
 puesto junior o de entrada para hacerlo dentro de un equipo.
 
@@ -34,11 +34,11 @@ puesto junior o de entrada para hacerlo dentro de un equipo.
 ### Contribuidor open source · Remoto
 **ago. 2026 – actualidad**
 
-**3.019 pull requests mergeadas** en 588 repositorios, **118 de ellos con más de
+**4.315 pull requests mergeadas** en 712 repositorios, **137 de ellos con más de
 10k★**; se mergeó el 85 % de las PRs que los mantenedores decidieron. Con código en Tailscale,
 deer-flow de ByteDance, RAGFlow, LiteLLM, Remotion, bat, Payload CMS, Symfony, MLflow y
-Haystack. Más merges por empresa: Microsoft (33), PostHog (32), Temporal (30), Redis (25),
-Sentry (23), NVIDIA (21). Todas en el [merge log](https://portfolio-alexgonzalez33.vercel.app).
+Haystack. Más merges por empresa: Microsoft (72), PostHog (77), Temporal (50), Redis (64),
+Sentry (47), NVIDIA (38). Todas en el [merge log](https://portfolio-alexgonzalez33.vercel.app).
 Mejores contribuciones:
 
 - **Tailscale** ([#22118](https://github.com/tailscale/tailscale/pull/22118), Go): arreglé la

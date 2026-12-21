@@ -1,6 +1,6 @@
 # Alex Castillo González
 
-**Software Engineer · Python · TypeScript · Ruby · 3,019 merged open-source PRs**
+**Software Engineer · Python · TypeScript · Ruby · 4,315 merged open-source PRs**
 
 Santo Domingo, Dominican Republic — UTC−4 · Remote, available immediately · Spanish passport · Spanish & Catalan (native), English (professional)
 [alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [github.com/pcbeingused33](https://github.com/pcbeingused33) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
@@ -11,7 +11,7 @@ Santo Domingo, Dominican Republic — UTC−4 · Remote, available immediately �
 
 I fix and ship code in other teams' codebases: reproduce the bug a user reported, write a test
 that fails, make the fix and take it through code review until it is merged. Since August
-2026, maintainers have merged **3,019 of my pull requests in 588 repositories at 413
+2026, maintainers have merged **4,315 of my pull requests in 712 repositories at 474
 organizations**, including Microsoft, NVIDIA, PostHog, Temporal, Redis and Sentry. I do this
 with **tanda**, an AI-assisted engineering system I built and maintain. Looking for an
 entry-level or junior role where I can do the same work inside one team.
@@ -35,10 +35,10 @@ entry-level or junior role where I can do the same work inside one team.
 ### Open-source contributor · Remote
 **Aug 2026 – present**
 
-**3,019 merged pull requests** in 588 repositories, **118 of them with over 10k★**; 85% of
+**4,315 merged pull requests** in 712 repositories, **137 of them with over 10k★**; 85% of
 the PRs maintainers decided on were merged. Merged into Tailscale, ByteDance's deer-flow,
 RAGFlow, LiteLLM, Remotion, bat, Payload CMS, Symfony, MLflow and Haystack. Most merges by
-company: Microsoft (33), PostHog (32), Temporal (30), Redis (25), Sentry (23), NVIDIA (21).
+company: Microsoft (72), PostHog (77), Temporal (50), Redis (64), Sentry (47), NVIDIA (38).
 All searchable in the [merge log](https://portfolio-alexgonzalez33.vercel.app). Best contributions:
 
 - **Tailscale** ([#22118](https://github.com/tailscale/tailscale/pull/22118), Go): fixed the

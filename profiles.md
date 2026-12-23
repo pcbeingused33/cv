@@ -24,7 +24,7 @@ I also contribute to open source. Projects such as Tailscale, LiteLLM and PostHo
 
 Before this I taught programming part-time at Le Wagon and ran my own small business in Toronto, so I'm used to dealing with customers and solving problems without much help.
 
-I'm looking for an internship, trainee or junior role in a team where I can learn and stay. Remote or in Santo Domingo, available immediately. Spanish and Catalan native, professional English.
+I'm looking for an internship, trainee or junior role in a team where I can learn and stay. Remote or in Santo Domingo, available immediately. Spanish and Catalan native, bilingual in English.
 
 Projects and code: portfolio-alexgonzalez33.vercel.app
 ```
@@ -76,7 +76,7 @@ También contribuyo a proyectos open source. Tailscale, LiteLLM y PostHog, entre
 
 Antes di clases de programación a tiempo parcial en Le Wagon y llevé mi propio negocio en Toronto, así que estoy acostumbrado a tratar con clientes y a resolver problemas con poca ayuda.
 
-Busco prácticas, un puesto trainee o junior en un equipo donde aprender y quedarme. En remoto o en Santo Domingo, con disponibilidad inmediata. Español y catalán nativos, inglés profesional.
+Busco prácticas, un puesto trainee o junior en un equipo donde aprender y quedarme. En remoto o en Santo Domingo, con disponibilidad inmediata. Español y catalán nativos, bilingüe en inglés.
 
 Proyectos y código: portfolio-alexgonzalez33.vercel.app
 ```

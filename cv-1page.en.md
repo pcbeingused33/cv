@@ -3,7 +3,7 @@
 **Junior Software Engineer · Python · TypeScript / React · Ruby on Rails**
 
 Santo Domingo, Dominican Republic (UTC−4) · Remote or Santo Domingo · Available immediately
-Spanish citizen · Spanish and Catalan (native), English (professional)
+Spanish citizen · Spanish and Catalan (native), English (bilingual)
 [alex.castillog33@gmail.com](mailto:alex.castillog33@gmail.com) · [linkedin.com/in/alexcastillogonzalez](https://www.linkedin.com/in/alexcastillogonzalez)
 [github.com/pcbeingused33](https://github.com/pcbeingused33) · [portfolio-alexgonzalez33.vercel.app](https://portfolio-alexgonzalez33.vercel.app)
 

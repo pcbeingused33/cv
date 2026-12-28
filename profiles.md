@@ -20,7 +20,7 @@ Some things you can open and try:
 • Docs Lite (React, TypeScript, PostgreSQL): a document editor with file import and sharing by role.
 • Business Ops Agent (Python, AWS, Terraform): lets an AI assistant work with a small business's catalog, stock and bookings.
 
-I also contribute to open source. Projects such as Tailscale, LiteLLM and PostHog have merged pull requests I submitted. There are more than 4,300 in total, and that number needs context: AI agents write most of that code, using tanda, a tool I built. I choose the projects, set the rules and handle what the agents escalate. AI use is disclosed.
+I also contribute to open source. Projects such as Tailscale, LiteLLM and PostHog have merged pull requests I submitted. There are more than 5,000 in total, and that number needs context: AI agents write most of that code, using tanda, a tool I built. I choose the projects, set the rules and handle what the agents escalate. AI use is disclosed.
 
 Before this I taught programming part-time at Le Wagon and ran my own small business in Toronto, so I'm used to dealing with customers and solving problems without much help.
 
@@ -35,7 +35,7 @@ Projects and code: portfolio-alexgonzalez33.vercel.app
 OPEN-SOURCE CONTRIBUTOR · Independent · Aug 2026 – Present
 I build tanda, a tool that coordinates AI coding agents, and use it to fix bugs in open-source projects.
 • I choose the projects, set the rules and handle what the agents escalate. Agents write most of the code, and new fixes are re-tested by a separate reviewer agent.
-• 4,300+ merged pull requests. AI use is disclosed.
+• 5,000+ merged pull requests. AI use is disclosed.
 • Examples: a broken redirect in Tailscale (#22118), a billing mismatch in LiteLLM (#44795) and lost analytics data in PostHog (#1091).
 
 FOUNDER & OWNER-OPERATOR · Churrería Calderón · Sep 2025 – Jul 2026
@@ -72,7 +72,7 @@ Algunas cosas que puedes abrir y probar:
 • Docs Lite (React, TypeScript, PostgreSQL): editor de documentos con importación de archivos y permisos por rol.
 • Business Ops Agent (Python, AWS, Terraform): permite a un asistente de IA trabajar con el catálogo, el stock y las reservas de un pequeño negocio.
 
-También contribuyo a proyectos open source. Tailscale, LiteLLM y PostHog, entre otros, han aceptado pull requests que envié. Son más de 4.300 en total, y ese número necesita contexto: la mayor parte de ese código lo escriben agentes de IA con tanda, una herramienta que construí. Yo elijo los proyectos, pongo las reglas y resuelvo lo que los agentes me pasan. El uso de IA se declara.
+También contribuyo a proyectos open source. Tailscale, LiteLLM y PostHog, entre otros, han aceptado pull requests que envié. Son más de 5.000 en total, y ese número necesita contexto: la mayor parte de ese código lo escriben agentes de IA con tanda, una herramienta que construí. Yo elijo los proyectos, pongo las reglas y resuelvo lo que los agentes me pasan. El uso de IA se declara.
 
 Antes di clases de programación a tiempo parcial en Le Wagon y llevé mi propio negocio en Toronto, así que estoy acostumbrado a tratar con clientes y a resolver problemas con poca ayuda.
 
@@ -87,7 +87,7 @@ Proyectos y código: portfolio-alexgonzalez33.vercel.app
 CONTRIBUIDOR OPEN SOURCE · Independiente · ago. 2026 – actualidad
 Construyo tanda, una herramienta que coordina agentes de IA que programan, y la uso para corregir errores en proyectos open source.
 • Elijo los proyectos, pongo las reglas y resuelvo lo que los agentes me pasan. Los agentes escriben la mayor parte del código, y otro agente revisor vuelve a probar los arreglos nuevos.
-• Más de 4.300 pull requests aceptadas. El uso de IA se declara.
+• Más de 5.000 pull requests aceptadas. El uso de IA se declara.
 • Ejemplos: una redirección rota en Tailscale (#22118), un error de facturación en LiteLLM (#44795) y datos de analítica perdidos en PostHog (#1091).
 
 FUNDADOR · Churrería Calderón · sept. 2025 – jul. 2026

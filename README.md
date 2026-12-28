@@ -54,7 +54,7 @@ Remote · Oct 2022
 
 Remote · Aug 2026 – present
 
-- 4,300+ merged pull requests, most of the code written by AI agents that I direct with **tanda**, a tool I built. I choose the projects, set the rules and handle what the agents escalate. AI use is disclosed.
+- 5,000+ merged pull requests, most of the code written by AI agents that I direct with **tanda**, a tool I built. I choose the projects, set the rules and handle what the agents escalate. AI use is disclosed.
 - Examples: [Tailscale #22118](https://github.com/tailscale/tailscale/pull/22118), a broken redirect; [LiteLLM #44795](https://github.com/BerriAI/litellm/pull/44795), a billing mismatch; [PostHog #1091](https://github.com/PostHog/posthog-python/pull/1091), lost analytics data.
 
 ### Manager, then founder · Family churro business

@@ -52,7 +52,7 @@ Remoto · oct. 2022
 
 Remoto · ago. 2026 – actualidad
 
-- Más de 4.300 pull requests aceptadas; la mayor parte del código la escriben agentes de IA que dirijo con **tanda**, una herramienta que construí. Elijo los proyectos, pongo las reglas y resuelvo lo que los agentes me pasan. El uso de IA se declara.
+- Más de 5.000 pull requests aceptadas; la mayor parte del código la escriben agentes de IA que dirijo con **tanda**, una herramienta que construí. Elijo los proyectos, pongo las reglas y resuelvo lo que los agentes me pasan. El uso de IA se declara.
 - Ejemplos: [Tailscale #22118](https://github.com/tailscale/tailscale/pull/22118), una redirección rota; [LiteLLM #44795](https://github.com/BerriAI/litellm/pull/44795), un error de facturación; [PostHog #1091](https://github.com/PostHog/posthog-python/pull/1091), datos de analítica que se perdían.
 
 ### Encargado y luego fundador · Negocio familiar de churrería
